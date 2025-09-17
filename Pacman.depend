@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1757891661 source:c:\users\juca\onedrive\documentos\code blocks\algoritmos e programação ll\jogo pacman (m1)\pacman\main.cpp
+	<iostream>
+	<string>
+	<cstdlib>
+	<ctime>
+	<limits>
+	<cctype>
+	<climits>
+	<iomanip>
+
